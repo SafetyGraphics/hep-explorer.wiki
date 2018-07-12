@@ -61,15 +61,6 @@ Visit number variable name
 
 **default:** `"VISITN"`
 
-
-## settings.visitn_col
-`string`
-
-Visit number variable name
-
-**default:** `"VISITN"`
-
-
 ## settings.baseline_visitn
 `string`
 
