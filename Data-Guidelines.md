@@ -1,7 +1,5 @@
 # Data Guidelines
 
-# Data Guidelines
-
 The Safety eDish chart is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md).
 The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) data structure by default but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns and fields specified below.
 
@@ -19,7 +17,7 @@ The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/sta
 
 ## Field Specifications
 
-By default, the labels for key eDish lab measures, as defined in `settings.measure_details`, are as follows:
+By default, the expected labels for key eDish lab measures, as defined in `settings.measure_details`, are as follows:
 
 | Column Name   | Field Value                       |
 |:--------------|:----------------------------------|
@@ -30,6 +28,6 @@ By default, the labels for key eDish lab measures, as defined in `settings.measu
 
 ## Settings
 No customization is needed to initialize a chart when the `data` object contains all default variables above.
-Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyResultsOverTime('body', {}).init(data)`.
+Just pass an empty object (`{}`) for `settings` and initialize the chart like so: `safetyedish('body', {}).init(data)`.
 
-All default column names and field values can be customized and additional data mappings (filters, groups, etc.) can up added via custom settings. See the [configuration page](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/wiki/Configuration) for details. 
+All column names and field values can be customized and additional data mappings (filters, groups, etc.) can be added using custom settings. See the [configuration page](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/wiki/Configuration) for details. 
