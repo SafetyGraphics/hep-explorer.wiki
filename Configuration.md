@@ -121,3 +121,24 @@ Variable label
 
 **default:** Automatically uses values specified in `settings.id_col`, `settings.group_cols` and 
 `settings.filters`
+
+## settings.group_cols
+`array`
+
+an array of grouping variables and associated metadata
+
+**default:** none
+
+### settings.group_cols[].value_col
+`string`
+
+Variable name
+
+**default:** none
+
+### settings.group_cols[].label
+`string`
+
+Variable label
+
+**default:** none
