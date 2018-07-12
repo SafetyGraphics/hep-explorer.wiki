@@ -254,3 +254,60 @@ Default cut point used for the given measure when viewing standard eDish (`setti
 Default cut point used for the given measure when viewing absolute values (`settings.display == "absolute"`)
 
 **default:** see `settings.measure_details`
+
+## settings.display
+`"string"`
+
+Defines the display type used on the eDish scatter plot on initial view. Can be changed by the user once the chart is rendered. Valid options are: 
+- `"relative_uln"` which shows the standard eDish view where values are scaled relative to the Upper Limit or Normal
+- `"relative_baseline"` which shows the mDish view where values are scaled relative to the participants baseline value
+- `"absolute"` which show the raw values for the measure
+
+## settings.axis_options
+`array`
+
+Defines nice labels for the different display options. 
+
+**default:** 
+```
+  axis_options: [
+        { label: 'Upper limit of normal adjusted (eDish)', value: 'relative_uln' },
+        { label: 'Baseline adjusted (mDish)', value: 'relative_baseline' },
+        { label: 'Raw Values', value: 'absolute' }
+    ]
+```
+
+## settings.measureBounds
+`array` of `number`
+
+Sets upper and lower percentiles used for defining outlier in the "Lab Summary Table" in the participant details section.
+
+**default:** `[0.01,0.99]`
+
+## settings.populationProfileURL
+`string`
+
+URL linking to additional charts related to population level analysis
+
+**default:** none
+
+## settings.participantProfileURL
+`string`
+
+URL linking to additional charts related to population level analysis. Will need an update in a future release to allow dynamic links for different participants. 
+
+**default:** none
+
+## settings.visit_window
+`number`
+
+Default visit window used to highlight eDish points where x and y measures occurred within the specified number of days. Editable by user after render. 
+
+**default:** 30
+
+## settings.point_size
+`string`
+
+Option to change point size based on a key variable. Can be set to any value defined in `settings.measure_variables[].label`. No custom point size is used when the option is set to `"uniform"` (the default).
+
+**default:** `"uniform"`
