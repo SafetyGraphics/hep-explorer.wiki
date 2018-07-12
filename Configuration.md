@@ -311,3 +311,40 @@ Default visit window used to highlight eDish points where x and y measures occur
 Option to change point size based on a key variable. Can be set to any value defined in `settings.measure_variables[].label`. No custom point size is used when the option is set to `"uniform"` (the default).
 
 **default:** `"uniform"`
+
+# Webcharts settings
+The object below contains the default Webcharts settings for the display.
+
+```
+  x: {
+        column: null, //set in onPreprocess/updateAxisSettings
+        label: null, // set in onPreprocess/updateAxisSettings,
+        type: 'linear',
+        behavior: 'raw',
+        format: '.2f'
+        //domain: [0, null]
+    },
+    y: {
+        column: null, // set in onPreprocess/updateAxisSettings,
+        label: null, // set in onPreprocess/updateAxisSettings,
+        type: 'linear',
+        behavior: 'raw',
+        format: '.2f'
+        //domain: [0, null]
+    },
+    marks: [
+        {
+            per: [], // set in syncSettings()
+            type: 'circle',
+            summarizeY: 'mean',
+            summarizeX: 'mean',
+            attributes: { 'fill-opacity': 0 }
+        }
+    ],
+    gridlines: 'xy',
+    color_by: null, //set in syncSettings
+    max_width: 900,
+    aspect: 1,
+    legend: { location: 'top' },
+    margin: { right: 25, top: 25, bottom: 75 }
+```
