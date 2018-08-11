@@ -303,6 +303,20 @@ Option to change point size based on a key variable. Can be set to any value def
 
 **default:** `"uniform"`
 
+## settings.r_ratio_filter
+`boolean`
+
+Specifies whether the R Ratio filter should be shown. R ratio is defined as: (ALT value/ULN for ALT) / (ALP value/ULN for ALP).
+
+**default:** `true`
+
+## settings.r_ratio_cut
+`numeric`
+
+Default cut point for R Ratio filter. Ignored when `r_ratio_filter` is `false`. User can update this setting via the UI when `r_ratio_filter` is `true`. 
+
+**default:** `0`
+
 # Webcharts settings
 The object below contains the default Webcharts settings for the display.
 
