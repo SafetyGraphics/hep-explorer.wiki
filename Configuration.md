@@ -134,48 +134,20 @@ Variable label
 
 **default:** none
 
-## settings.measure_details
-`array`
+## settings.measure_values
+`object`
 
-An array defining key properties of the lab measures used in eDish evaluations.
+An object defining the data values from `measure_col` for the lab measures used in eDish evaluations. ]
 
 **default:** 
+
 ```
-[
-        {
-            label: 'ALT',
-            measure: 'Aminotransferase, alanine (ALT)',
-            axis: 'x',
-            imputation: 'data-driven',
-            cut: {
-                relative_baseline: 3.8,
-                relative_uln: 3,
-                absolute: 1.0
-            }
-        },
-        {
-            label: 'ALP',
-            measure: 'Alkaline phosphatase (ALP)',
-            axis: null,
-            imputation: 'data-driven',
-            cut: {
-                relative_baseline: 3.8,
-                relative_uln: 1,
-                absolute: 1.0
-            }
-        },
-        {
-            label: 'TB',
-            measure: 'Total Bilirubin',
-            axis: 'y',
-            imputation: 'data-driven',
-            cut: {
-                relative_baseline: 4.8,
-                relative_uln: 2,
-                absolute: 40
-            }
-        }
-    ]
+  {
+    ALT: 'Aminotransferase, alanine (ALT)',
+    AST: 'Aminotransferase, aspartate (AST)',
+    TB: 'Total Bilirubin',
+    ALP: 'Alkaline phosphatase (ALP)'
+  },
 ```
 
 ### settings.measure_details[].label
@@ -254,14 +226,14 @@ Defines the display type used on the eDish scatter plot on initial view. Can be 
 - `"relative_baseline"` which shows the mDish view where values are scaled relative to the participants baseline value
 - `"absolute"` which show the raw values for the measure
 
-## settings.axis_options
+## settings.display_options
 `array`
 
 Defines nice labels for the different display options. 
 
 **default:** 
 ```
-  axis_options: [
+  display_options: [
         { label: 'Upper limit of normal adjusted (eDish)', value: 'relative_uln' },
         { label: 'Baseline adjusted (mDish)', value: 'relative_baseline' },
         { label: 'Raw Values', value: 'absolute' }
