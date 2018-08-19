@@ -150,73 +150,82 @@ An object defining the data values from `measure_col` for the lab measures used 
   },
 ```
 
-### settings.measure_details[].label
-`string`
+### settings.x_options
+`array` or `string`
 
-short text label for the measure
+Specifies variable options for the x-axis using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. 
 
-**default:** see `settings.measure_details`
+**default:** `['ALT', 'AST', 'ALP']`
 
+### settings.y_options
+`array` or `string`
 
-### settings.measure_details[].measure
-`string`
+Specifies variable options for the y-axis using the key values from config.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
 
-Long text label for the measure, used as label for chart axis
+**default:** `['TB']`
 
-**default:** see `settings.measure_details`
+### settings.size_options
+`array` or `string`
 
+Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown - an additional 'None' option (the default) is added to the control to allow for uniform point sizing. 
 
-### settings.measure_details[].axis
-`string`
+**default:** `['ALT', 'AST', 'ALP','TB']`
 
-Specifies whether the measure should be displayed on the x or y axis in the eDish scatter plot. Valid options are `"x"` and `"y"` and `null`. Note that measures with no axis value (or `null`) specified, are not shown in the eDish scatter plot, but are included in participant summaries opened by clicking points on the scatter plot. 
+### settings.imputation_methods
+`array` of `string`
 
-**default:** `"x"` for "Aminotransferase, alanine (ALT)" and `"y"` for "Total Bilirubin", `null` otherwise as shown in `settings.measure_details`
-
-### settings.measure_details[].imputation
-`string`
-
-specified how data should be imputed for the specified measure. Valid options are:
+Specifies how data should be imputed for each measure specified in `config.measure_values`. Valid options are:
 - `"data-driven"` is the default and it takes 0 values and sets them to 0.5 times the minimum value for the measure across all participants/time points
-- `"user-defined"` takes all values less than `measure_details.imputation_value` and sets then to 0.5 times `measure_details.imputation_value`. (The `imputation_value` option is ignored otherwise)
+- `"user-defined"` takes all values less than `config[key].imputation_value` and sets then to 0.5 times `config[key].imputation_value`. (The `config.imputation_value` option is ignored otherwise)
 - `"drop"` means all 0 values are dropped. 
 
-**default:** `"data-driven"`
+**default:** 
+```
+{
+  ALT: 'data-driven',
+  AST: 'data-driven',
+  TB: 'data-driven',
+  ALP: 'data-driven'
+}
+```
 
-### settings.measure_details[].imputation_value
+### settings.imputation_values
 `number`
 
-used as described above when `settings.measure_details.imputation` is set to "user-defined"
+used as described above when `config.imputation_method` is set to "user-defined"
 
 **default:** none
 
-### settings.measure_details[].cut
+### settings.cuts
 `object`
 
-Object defining default cut-points for the 3 different types of supported eDish displays
+Object defining default cut-points for each measure defined in `config.measure_values` for each of the different types of supported eDish displays defined in `config.display`
 
-**default:** see `settings.measure_details`
-
-#### settings.measure_details[].cut.relative_baseline
-`number`
-
-Default cut point used for the given measure when viewing mDish (`settings.display == "relative_baseline"`)
-
-**default:** see `settings.measure_details`
-
-#### settings.measure_details[].cut.relative_uln
-`number`
-
-Default cut point used for the given measure when viewing standard eDish (`settings.display == "relative_ULN"`)
-
-**default:** see `settings.measure_details`
-
-#### settings.measure_details[].cut.absolute
-`number`
-
-Default cut point used for the given measure when viewing absolute values (`settings.display == "absolute"`)
-
-**default:** see `settings.measure_details`
+**default:**
+```
+{
+  ALT: {
+    relative_baseline: 3.8,
+    relative_uln: 3,
+    absolute: 1.0
+  },
+  AST: {
+    relative_baseline: 3.8,
+    relative_uln: 3,
+    absolute: 1.0
+  },
+  TB: {
+    relative_baseline: 4.8,
+    relative_uln: 2,
+    absolute: 40
+  },
+  ALP: {
+    relative_baseline: 3.8,
+    relative_uln: 1,
+    absolute: 1.0
+  }
+}
+```
 
 ## settings.display
 `"string"`
