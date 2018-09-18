@@ -298,6 +298,20 @@ Default cut point for R Ratio filter. Ignored when `r_ratio_filter` is `false`. 
 
 **default:** `0`
 
+## settings.showTitle
+`boolean`
+
+Specifies whether the title should be drawn above the controls. 
+
+**default:** `true`
+
+## settings.warningText
+`string`
+
+Informational text to be displayed near the top of the controls (beneath the title, if any). No warning is displayed if `warningText` is false-y.
+
+**default:** `'Caution: This interactive graphic is not validated. Any clinical recommendations based on this tool should be confirmed using your organizations standard operating procedures.'`
+
 # Webcharts settings
 The object below contains the default Webcharts settings for the display.
 
