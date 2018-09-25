@@ -9,7 +9,7 @@ In addition to the standard Webcharts settings several custom settings not avail
 ## settings.id_col
 `string`
 
-unique identifier variable name
+Unique subject identifier variable name
 
 **default:** `"USUBJID"`
 
