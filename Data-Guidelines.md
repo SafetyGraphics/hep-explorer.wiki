@@ -1,7 +1,7 @@
 # Data Guidelines
 
 The Safety eDish chart is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md).
-The chart expects an [ADaM-esque](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) data structure by default but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns and fields specified below.
+The chart expects an [SDTM-esque](https://www.cdisc.org/standards/foundational/sdtm) data structure by default but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns and fields specified below. The [ADaM data standard](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) is also supported as is shown in this test page ([Settings](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/blob/master/test/index.js#L14-L48), [eDish Graphic](https://asa-dia-interactivesafetygraphics.github.io/safety-eDISH/test/)). 
 
 ## Data Specification
 
