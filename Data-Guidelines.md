@@ -3,6 +3,8 @@
 The Safety eDish chart is initialized with JSON data files that match the format created by [d3.csv()](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md).
 The chart expects an [SDTM-esque](https://www.cdisc.org/standards/foundational/sdtm) data structure by default but can be customized to work with any dataset that contains one row per participant per time point per measure and includes the required columns and fields specified below. The [ADaM data standard](https://www.cdisc.org/system/files/members/standard/foundational/adam/analysis_data_model_v2.1.pdf) is also supported as shown in this test page: [Settings](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/blob/master/test/index.js#L14-L48), [eDish Graphic](https://asa-dia-interactivesafetygraphics.github.io/safety-eDISH/test/). 
 
+Note that all loaded data is used the calculate the maximal values for the eDish and mDish plots. It is left for the user to subset out visits that are not of clinical interest (e.g. pre-baseline visits, post-study follow-up)
+
 ## Data Specification
 
 | Settings Variable       | Description               | Default | Required? |
