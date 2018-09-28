@@ -153,14 +153,14 @@ An object defining the data values from `measure_col` for the lab measures used 
 ### settings.x_options
 `array` or `string`
 
-Specifies variable options for the x-axis using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. 
+Specifies variable options for the x-axis using the key values from settings.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. 
 
 **default:** `['ALT', 'AST', 'ALP']`
 
 ### settings.y_options
 `array` or `string`
 
-Specifies variable options for the y-axis using the key values from config.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
+Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
 
 **default:** `['TB']`
 
