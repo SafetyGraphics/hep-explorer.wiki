@@ -150,24 +150,30 @@ An object defining the data values from `measure_col` for the lab measures used 
   },
 ```
 
-### settings.x_options
+## settings.x_options
 `array` or `string`
 
 Specifies variable options for the x-axis using the key values from settings.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. 
 
 **default:** `['ALT', 'AST', 'ALP']`
 
-### settings.y_options
+## settings.y_options
 `array` or `string`
 
 Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
 
 **default:** `['TB']`
+## settings.point_size
+`string`
 
-### settings.size_options
+Option to change point size based on a key variable. Can be set to any value defined in `settings.measure_variables[].label`. No custom point size is used when the option is set to `"Uniform"` (the default).
+
+**default:** `"Uniform"`
+
+## settings.point_size_options
 `array` or `string`
 
-Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown - an additional 'None' option (the default) is added to the control to allow for uniform point sizing. 
+Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown - an additional 'Uniform' option (the default) is added to the control to allow for uniform point sizing. 
 
 **default:** `['ALT', 'AST', 'ALP','TB']`
 
@@ -189,14 +195,14 @@ Specifies how data should be imputed for each measure specified in `config.measu
 }
 ```
 
-### settings.imputation_values
+## settings.imputation_values
 `number`
 
 used as described above when `config.imputation_method` is set to "user-defined"
 
 **default:** none
 
-### settings.cuts
+## settings.cuts
 `object`
 
 Object defining default cut-points for each measure defined in `config.measure_values` for each of the different types of supported eDish displays defined in `config.display`
@@ -276,13 +282,6 @@ URL linking to additional charts related to population level analysis. Will need
 Default visit window used to highlight eDish points where x and y measures occurred within the specified number of days. Editable by user after render. 
 
 **default:** 30
-
-## settings.point_size
-`string`
-
-Option to change point size based on a key variable. Can be set to any value defined in `settings.measure_variables[].label`. No custom point size is used when the option is set to `"uniform"` (the default).
-
-**default:** `"uniform"`
 
 ## settings.r_ratio_filter
 `boolean`
