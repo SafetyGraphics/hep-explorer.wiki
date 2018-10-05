@@ -53,6 +53,12 @@ ULN variable name
 
 **default:** `"STNRHI"`
 
+## settings.visit_col
+`string`
+
+Visit variable name
+
+**default:** `"VISIT"`
 
 ## settings.visitn_col
 `string`
