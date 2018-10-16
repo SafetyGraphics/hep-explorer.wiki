@@ -53,6 +53,13 @@ ULN variable name
 
 **default:** `"STNRHI"`
 
+## settings.studyday_col
+`string`
+
+Study day variable name
+
+**default:** `"DY"`
+
 ## settings.visit_col
 `string`
 
