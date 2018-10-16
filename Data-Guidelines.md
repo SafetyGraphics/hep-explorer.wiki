@@ -15,7 +15,7 @@ Note that all loaded data is used the calculate the maximal values for the eDish
 | value_col               | Result or Finding         | STRESN  | Y         |
 | unit_col                | Units                     | STRESU  | Y         |
 | normal_col_high         | Upper Limit of Normal     | STNRHI  | Y         |
-| normal_col_low          | Units                     | STNRLO  | N         |
+| normal_col_low          | Lower Limit of Normal     | STNRLO  | N         |
 
 ## Field Specifications
 
