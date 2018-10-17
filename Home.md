@@ -7,7 +7,7 @@ This wiki contains technical details about usage of the tool. See the project [r
 
 ## Links
 
-- [Interactive Example](https://asa-dia-interactivesafetygraphics.github.io/safety-eDISH/test/)
+- Interactive Examples- [1](https://asa-dia-interactivesafetygraphics.github.io/safety-eDISH/test/), [2](https://bl.ocks.org/jwildfire/raw/3ccfa6ef3e8a1cd259bbde89f52f6560/)
 - [Configuration](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/wiki/Configuration) 
 - [API](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/wiki/API)
 - [Data Guidelines](https://github.com/ASA-DIA-InteractiveSafetyGraphics/safety-eDISH/wiki/Data-Guidelines)
