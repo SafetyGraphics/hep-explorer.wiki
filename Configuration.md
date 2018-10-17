@@ -147,6 +147,27 @@ Variable label
 
 **default:** none
 
+## settings.analysisFlag
+`object`
+
+Flags records for use in the eDish and mDish calculations. 
+
+**default:** none
+
+### settings.analysisFlag.value_col
+`string`
+
+Indicates which column should be used to flag rows for inclusion eDish and mDish analysis 
+
+**default:** none
+
+### settings.analysisFlag.values
+`array` or `string`
+
+Indicates which values should be used to flag rows for inclusion eDish and mDish analysis 
+
+**default:** none
+
 ## settings.measure_values
 `object`
 
@@ -176,6 +197,7 @@ Specifies variable options for the x-axis using the key values from settings.mea
 Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
 
 **default:** `['TB']`
+
 ## settings.point_size
 `string`
 
