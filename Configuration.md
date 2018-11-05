@@ -65,21 +65,33 @@ Study day variable name
 
 Visit variable name
 
-**default:** `"VISIT"`
+**default:** `null`
 
 ## settings.visitn_col
 `string`
 
 Visit number variable name
 
-**default:** `"VISITN"`
+**default:** `null`
 
-## settings.baseline_visitn
+## settings.baseline
+`object`
+
+Object defining the baseline visit of the study. 
+
+### settings.baseline.value_col
 `string`
 
-Value of baseline visit number. Used to calculate mDish. 
+Column containing the baseline visit data
 
-**default:** `"1"`
+**default:** `"DY"`
+
+### settings.baseline.values
+`array`
+
+One or more values found in `settings.baseline.value_col` indicating that the record represents the baseline visit. 
+
+**default:** [0]
 
 ## settings.filters
 `array`
