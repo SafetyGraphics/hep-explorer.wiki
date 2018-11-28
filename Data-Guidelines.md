@@ -17,8 +17,8 @@ Six variables are required to create an eDish plot: ID, Measure, Value, high and
 | id_col                  | Unique Subject Identifier (char)| USUBJID        | USUBJID | Y         |
 | measure_col             | Name of Measure or Test (chart) | TEST           | PARAM   | Y         |
 | value_col               | Result or Finding (numeric)     | STRESN         | AVAL    | Y         |
-| normal_col_high         | Upper Limit of Normal (numeric) | STNRHI         | A1LO    | Y         |
-| normal_col_low          | Lower Limit of Normal (numeric) | STNRLO         | A1HI    | Y         |
+| normal_col_high         | Upper Limit of Normal (numeric) | STNRHI         | ANRHI    | Y         |
+| normal_col_low          | Lower Limit of Normal (numeric) | STNRLO         | ANRLO    | Y         |
 | studyday_col            | Study Day (numeric)             | DY             | ADY     | Y         |
 
 ### Optional Data Column Settings
@@ -27,13 +27,15 @@ Users may customize the chart with the additional data mappings given below. Not
 
 | Settings Variable       | Description                 | SDTM   | ADaM    | Required? |
 |:------------------------|:----------------------------|:-------|:--------|:----------|
-| visitn_col              | Visit Number                | VISITN | VISITN  | N         |
+| visitn_col              | Visit Number                | VISITNUM | VISITNUM  | N         |
 | visit_col               | Visit Name                  | VISIT  | VISIT   | N         |
-| filter[].value_col      | Visit-level filter(s)       |        |         | N         |
+| filter[].value_col      | Visit-level filter(s)       | SEX, RACE, etc*  |         | N         |
 | details[].value_col     | Person-level descriptive(s) |        |         | N         |
-| group_cols[].value_col  | Grouping variable(s)        | TRT    | TRTA    | N         |
+| group_cols[].value_col  | Grouping variable(s)        | ACTARM*| TRTA    | N         |
 | baseline.value_col      | Baseline Visit definition   | DY     | ADY     | N         |
-| analysisFlag.value_col  | Analysis Visit Flag         | EPOCH  | EPOCH   | N         |
+| analysisFlag.value_col  | Analysis Visit Flag         | EPOCH  | ANL01FL | N         |
+
+* - merged from demographics data domain. 
 
 # Data Field Settings
 
