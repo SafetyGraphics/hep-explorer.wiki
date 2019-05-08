@@ -74,6 +74,41 @@ Visit number variable name
 
 **default:** `null`
 
+## settings.exposure_stdy_col
+`string`
+
+Exposure start day variable name. Note: setting is ignored if exposure data domain is not provided. 
+
+**default:** `'EXSTDY'`
+
+## settings.exposure_endy_col
+`string`
+
+Exposure end day variable name. Note: setting is ignored if exposure data domain is not provided. 
+
+**default:** `'EXENDY'`
+
+## settings.exposure_trt_col
+`string`
+
+Exposure treatment name variable name. Note: setting is ignored if exposure data domain is not provided. 
+
+**default:** `'EXTRT'`
+
+## settings.exposure_dose_col
+`string`
+
+Exposure dose variable name. Note: setting is ignored if exposure data domain is not provided. 
+
+**default:** `'EXDOSE'`    
+
+## settings.exposure_dosu_col
+`string`
+
+Exposure dose variable name. Note: setting is ignored if exposure data domain is not provided. 
+
+**default:** `'EXDOSU'` 
+
 ## settings.baseline
 `object`
 
