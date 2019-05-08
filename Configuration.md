@@ -344,12 +344,12 @@ Default cut point for R Ratio filter. Ignored when `r_ratio_filter` is `false`. 
 
 **default:** `0`
 
-## settings.showTitle
-`boolean`
+## settings.title
+`character`
 
-Specifies whether the title should be drawn above the controls. 
+Title to be drawn above the controls. Use an empty string or `NULL` if no title is desired. 
 
-**default:** `true`
+**default:** `"Hepatic Safety Explorer"`
 
 ## settings.warningText
 `string`
