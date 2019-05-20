@@ -149,6 +149,13 @@ Variable label
 
 **default:** none
 
+## settings.filters_multiselect
+`boolean`
+
+If `true` filters are set up to allow multiple selections.
+
+**default:** `true`
+
 ## settings.details
 `array`
 
