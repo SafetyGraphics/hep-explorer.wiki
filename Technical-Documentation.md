@@ -23,7 +23,8 @@ Feature tests for the participant details section which appears when clicking a 
 - Confirm that clicking a data point in the chart opens the Participant Details for the selected participant. Three new sections should appear:
   - Participant Details – horizontal text-based list or participant characteristics
   - Standardized Lab Values by Visit – Line chart showing key measures
-  - Raw Lab Values Summary Table – Table with small charts summarizing lab values 
+  - Raw Lab Values Summary Table – Table with small charts summarizing lab values
+  - R Ratio by Visit - Line chart showing R Ratio values for Study Day
 - Confirm that the Standardized Lab Values by Visit chart has a Select Labs filter that is a multi-select box of labs. Confirm that all labs are selected by default and you can control click to select or deselect labs. Confirm that the chart only shows lines that correspond to the selected labs in the filter. 
 - Confirm that there is a Y-axis Display Type filter that is a drop down that allows you to select between different baseline or upper limit y-axis values.
 - Confirm that hovering over a line in the Standardized Lab Values by Visit chart displays a reference line for that lab as a dotted line in the chart.
