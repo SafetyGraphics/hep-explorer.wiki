@@ -83,7 +83,6 @@ Feature tests for the settings section in the sidebar
 - Confirm that changing the plot style control causes the the scatter plot points to update. Using the participants details view, confirm that the point position is correct. Selecting "Max Values" should show the point using max values across all visits, while selecting "By Study Day" should show the points using the most recent values collected on or before the selected study day.
 - Confirm the study day slider defaults to the first non-negative study day in the data.
 - Confirm that clicking a different value on the study day slider changes the position of the points
-- Confirm that clicking a different value on the study day slider changes the position of the points.
 - Confirm that all controls (filters, point size, etc) and the participant profile (clicking a point) works in the expected way on the "By Study Day" view
 - Confirm that clicking the play button starts an animation from the currently selected study day until the end of the study.
 - Confirm that while the animation is running, a square stop icon is shown instead of the triangular play button.
