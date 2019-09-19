@@ -302,22 +302,18 @@ Object defining default cut-points for each measure defined in `config.measure_v
   ALT: {
     relative_baseline: 3.8,
     relative_uln: 3,
-    absolute: 1.0
   },
   AST: {
     relative_baseline: 3.8,
     relative_uln: 3,
-    absolute: 1.0
   },
   TB: {
     relative_baseline: 4.8,
     relative_uln: 2,
-    absolute: 40
   },
   ALP: {
     relative_baseline: 3.8,
     relative_uln: 1,
-    absolute: 1.0
   }
 }
 ```
@@ -328,7 +324,8 @@ Object defining default cut-points for each measure defined in `config.measure_v
 Defines the display type used on the eDish scatter plot on initial view. Can be changed by the user once the chart is rendered. Valid options are: 
 - `"relative_uln"` which shows the standard eDish view where values are scaled relative to the Upper Limit or Normal
 - `"relative_baseline"` which shows the mDish view where values are scaled relative to the participants baseline value
-- `"absolute"` which show the raw values for the measure
+
+Note: Support for an `"absolute"` option used to show the raw values for the measure was removed prior to the v1 release. 
 
 ## settings.display_options
 `array`
@@ -339,8 +336,7 @@ Defines nice labels for the different display options.
 ```
   display_options: [
         { label: 'Upper limit of normal adjusted (eDish)', value: 'relative_uln' },
-        { label: 'Baseline adjusted (mDish)', value: 'relative_baseline' },
-        { label: 'Raw Values', value: 'absolute' }
+        { label: 'Baseline adjusted (mDish)', value: 'relative_baseline' }
     ]
 ```
 
