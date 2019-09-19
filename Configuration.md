@@ -321,7 +321,7 @@ Object defining default cut-points for each measure defined in `config.measure_v
 ### settings.cuts.defaults
 `object`
 
-Default cut values to be used when no user settings are provided. 
+Default cut values to be used when no user settings are provided. Added in v1.1.1.
 
 **default:**
 ```
