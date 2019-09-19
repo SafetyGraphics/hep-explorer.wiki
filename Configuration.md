@@ -294,7 +294,7 @@ used as described above when `config.imputation_method` is set to "user-defined"
 ## settings.cuts
 `object`
 
-Object defining default cut-points for each measure defined in `config.measure_values` for each of the different types of supported eDish displays defined in `config.display`. If `config.measure_values` is customized to add additional key measures, then 3.8 and 3 are used for the baseline and ULN cut points respectively unless the user provides values using the format shown below. 
+Object defining default cut-points for each measure defined in `config.measure_values` for each of the different types of supported eDish displays defined in `config.display`. If `config.measure_values` is customized to add additional key measures, then values from `cuts.defaults` are used unless the user provides values using the format shown below. 
 
 **default:**
 ```
@@ -315,6 +315,19 @@ Object defining default cut-points for each measure defined in `config.measure_v
     relative_baseline: 3.8,
     relative_uln: 1
   }
+}
+```
+
+### settings.cuts.defaults
+`object`
+
+Default cut values to be used when no user settings are provided. 
+
+**default:**
+```
+{
+  relative_baseline: 3.8,
+  relative_uln: 3
 }
 ```
 
