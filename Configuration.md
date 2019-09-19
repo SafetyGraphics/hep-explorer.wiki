@@ -301,19 +301,19 @@ Object defining default cut-points for each measure defined in `config.measure_v
 {
   ALT: {
     relative_baseline: 3.8,
-    relative_uln: 3,
+    relative_uln: 3
   },
   AST: {
     relative_baseline: 3.8,
-    relative_uln: 3,
+    relative_uln: 3
   },
   TB: {
     relative_baseline: 4.8,
-    relative_uln: 2,
+    relative_uln: 2
   },
   ALP: {
     relative_baseline: 3.8,
-    relative_uln: 1,
+    relative_uln: 1
   }
 }
 ```
