@@ -238,17 +238,22 @@ An object defining the data values from `measure_col` for the lab measures used 
   },
 ```
 
+## settings.add_measures
+`boolean`
+
+[**Added in v1.2**] 
+
 ## settings.x_options
 `array` or `string`
 
-Specifies variable options for the x-axis using the key values from settings.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. 
+Specifies variable options for the x-axis using the key values from settings.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
 
-**default:** `['ALT', 'AST', 'ALP']`
+**default:** `'all'`
 
 ## settings.y_options
 `array` or `string`
 
-Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. 
+Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
 
 **default:** `['TB']`
 
@@ -262,9 +267,9 @@ Option to change point size based on a key variable. Can be set to any value def
 ## settings.point_size_options
 `array` or `string`
 
-Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown - an additional 'Uniform' option (the default) is added to the control to allow for uniform point sizing. 
+Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). Options for 'Uniform' (the default) and 'rRatio'  are automatically added to the control in addition to the user selections to allow for uniform point sizing or sizing based on the participant's R-Ratio. A control allowing the user to interactively change the point size variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
 
-**default:** `['ALT', 'AST', 'ALP','TB']`
+**default:** `'all'`
 
 ### settings.imputation_methods
 `array` of `string`
