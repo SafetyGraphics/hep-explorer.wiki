@@ -225,7 +225,7 @@ Indicates which values should be used to flag rows for inclusion eDish and mDish
 ## settings.measure_values
 `object`
 
-An object defining the data values from `measure_col` for the lab measures used in eDish evaluations. ]
+An object defining the data values from `measure_col` for the lab measures used in eDish evaluations. 
 
 **default:** 
 
@@ -241,12 +241,14 @@ An object defining the data values from `measure_col` for the lab measures used 
 ## settings.add_measures
 `boolean`
 
-[**Added in v1.2**] 
+If `true`, all unique values from `settings.measure_col` are automatically added to the `settings.measure_values` object. Can be paired with the `"all"` option for `settings.x_options`, `settings.y_options` and `settings.point_size_options` to allow for flexible interactive axis controls using all available data. Added in v1.2.
+
+**default:** `false`
 
 ## settings.x_options
 `array` or `string`
 
-Specifies variable options for the x-axis using the key values from settings.measure_values (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
+Specifies variable options for the x-axis using the key values from `settings.measure_values` (e.g. "ALT"). When multiple options are specified, a control allowing the user to interactively change the x variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
 
 **default:** `'all'`
 
@@ -304,14 +306,6 @@ Object defining default cut-points for each measure defined in `config.measure_v
 **default:**
 ```
 {
-  ALT: {
-    relative_baseline: 3.8,
-    relative_uln: 3
-  },
-  AST: {
-    relative_baseline: 3.8,
-    relative_uln: 3
-  },
   TB: {
     relative_baseline: 4.8,
     relative_uln: 2
@@ -326,7 +320,7 @@ Object defining default cut-points for each measure defined in `config.measure_v
 ### settings.cuts.defaults
 `object`
 
-Default cut values to be used when no user settings are provided. Added in v1.1.1.
+Default cut values to be used when no user settings are provided. Added in v1.2.
 
 **default:**
 ```
