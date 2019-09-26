@@ -252,26 +252,40 @@ Specifies variable options for the x-axis using the key values from `settings.me
 
 **default:** `'all'`
 
+## settings.x_default
+`string`
+
+String indicating the starting value for the x-axis when the chart is loaded. Must be an option from the `settings.x_options` array. First item in the `settings.x_options` array is used if an invalid option is specified. 
+
+**default:** `'ALT'`
+
 ## settings.y_options
 `array` or `string`
 
-Specifies variable options for the y-axis using the key values from settings.measure_values (e.g. "TB"). When multiple options are specified, a control allowing the user to interactively change the y variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
+See `settings.x_options`. 
 
 **default:** `['TB']`
 
-## settings.point_size
+## settings.y_default
 `string`
 
-Option to change point size based on a key variable. Can be set to any value defined in `settings.measure_variables[].label`. No custom point size is used when the option is set to `"Uniform"` (the default).
+See `settings.x_default`.
 
-**default:** `"Uniform"`
+**default:** `'TB'`
 
 ## settings.point_size_options
 `array` or `string`
 
-Specifies variable options for the setting the radius of the points using the key values from config.measure_values (e.g. "ALT"). Options for 'Uniform' (the default) and 'rRatio'  are automatically added to the control in addition to the user selections to allow for uniform point sizing or sizing based on the participant's R-Ratio. A control allowing the user to interactively change the point size variable is shown. Specifying `'all'` (added in v1.2) uses all options from `measure_values`. 
+See `settings.x_options`. For point size, options for 'Uniform' (the default) and 'rRatio'  are automatically added to the control in addition to the users selections.
 
 **default:** `'all'`
+
+## settings.point_size_default
+`string`
+
+See `settings.x_default`.
+
+**default:** `"Uniform"`
 
 ### settings.imputation_methods
 `array` of `string`
