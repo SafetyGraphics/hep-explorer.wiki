@@ -75,8 +75,40 @@ Feature tests for the settings section in the sidebar
 - Confirm there is are “[measure] Reference Line” settings  where [measure] is set to one of the key variables (typically TB, ALT, AST, or ASP) depending on the current variables used for the x- and y-axes. Confirm that this field is a box with a number that can be adjusted either by changing the number in the box, or by dragging the x-axis reference dotted line in the chart itself. Changing the number in the box should shift the line in the chart to the appropriate new spot on the x-axis, dragging the line in the chart should update the number in the box to show the axis point to which you dragged the line.
 - Confirm there is a Point Size setting drop down field that allows for the selection of different measures in the chart to have a larger point radius to make them more visible. The default selection should be Uniform, with the other options being ALT, ASP, ALP, TB.
 - Confirm there is an Axis Type setting drop down field that allows you to change the chart between linear or log Axes. The default selection should be linear.
-- Confirm there is a Highlight Points Based on Timing setting number field that updates the chart’s fill points with max values less than X days apart. As you increase the setting number, you should see more points fill in in the chart. Confirm that the footnote regarding timing is shown below the main chart and that it updates when the control is changed (including good grammar for 0 and 1 days). 
+- Confirm there is a Highlight Points Based on Timing setting number field that updates the chart’s fill points with max values less than X days apart. As you increase the setting number, you should see more points fill in in the chart. Confirm that the footnote regarding timing is shown below the main chart and that it updates when the control is changed (including good grammar for 0 and 1 days).
+- Confirm that the x-axis measure  and Point Size options show the long name, not just the three letter abbreviation, (ex.: "Aminotransferase, alanine (ALT)", "Alkaline phosphatase (ALP)", etc.)
 - Confirm there is a Reset Chart button at the bottom of the Settings section that resets the chart to its default view and default Filters and Settings.
+- Confirm that all options should be shown for x and point size, but the y-axis control should be hidden by default since TB is the only option.
+- Confirm that the add_measures setting adds additional options under the x-Axis and point size controls. settings = {add_measures:true}
+- Confirm that the new "all" option works as expected for the axes and point-size controls, including for the y-axis, so that changing settings to {x_options:["ALT","ALP"],y_options="all", point_size_options:["TB","AST"]} adds the Y-axis Measure dropdown.
+- Confirm that the new "all" options works in tandem with {add_measures:true} as well.
+- Confirm that changing the _default settings updates the default values for the given controls on initial load, and that the controls still work as expected. {settings = {x_default:"ALP",y_options="all", y_default:"ALT", point_size_default:"rRatio"}}
+- Confirm that updating the cuts object works as expected. With the settings below, TB should have its cut point set to 2, ALP should be 4, AST should be 5 and all other measures should be 6.
+{
+    "add_measures": true,
+    "cuts": {
+        "ALP": {
+            "relative_baseline": 4.8,
+            "relative_uln": 4
+        },
+        "AST": {
+            "relative_baseline": 5.8,
+            "relative_uln": 5
+        },
+        "defaults": {
+            "relative_baseline": 6.8,
+            "relative_uln": 6
+        }
+    },
+   "baseline": {
+        "value_col": "DY",
+        "values": [
+            1
+        ]
+    }
+}
+- Confirm that with the same settings in place as above, when you change Display Type to mDish, then TB should have its cut point set to 4.8, ALP should be 4.8, AST should be 5.8 and all other measures should be 6.8.
+- Confirm that a single new measure can be added to the x axis and point size controls with the settings {measure_values:{ige:"IgE"}}. Adding add_measures:true to the settings should still add all measures.
 
 ### Plot Style
 - Confirm that changing the plot style control shows/hides the study day slider under the chart.
