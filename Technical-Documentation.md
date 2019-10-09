@@ -80,9 +80,9 @@ Feature tests for the settings section in the sidebar
 - Confirm there is a Reset Chart button at the bottom of the Settings section that resets the chart to its default view and default Filters and Settings.
 - Confirm that all options should be shown for x and point size, but the y-axis control should be hidden by default since TB is the only option.
 - Confirm that the add_measures setting adds additional options under the x-Axis and point size controls. settings = {add_measures:true}
-- Confirm that the new "all" option works as expected for the axes and point-size controls, including for the y-axis, so that changing settings to {x_options:["ALT","ALP"],y_options="all", point_size_options:["TB","AST"]} adds the Y-axis Measure dropdown.
+- Confirm that the new "all" option works as expected for the axes and point-size controls, including for the y-axis, so that changing settings to {x_options:["ALT","ALP"],y_options:"all", point_size_options:["TB","AST"]} adds the Y-axis Measure dropdown.
 - Confirm that the new "all" options works in tandem with {add_measures:true} as well.
-- Confirm that changing the _default settings updates the default values for the given controls on initial load, and that the controls still work as expected. {settings = {x_default:"ALP",y_options="all", y_default:"ALT", point_size_default:"rRatio"}}
+- Confirm that changing the _default settings updates the default values for the given controls on initial load, and that the controls still work as expected. {settings = {x_default:"ALP",y_options:"all", y_default:"ALT", point_size_default:"rRatio"}}
 - Confirm that updating the cuts object works as expected. With the settings below, TB should have its cut point set to 2, ALP should be 4, AST should be 5 and all other measures should be 6.
 {
     "add_measures": true,
