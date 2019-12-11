@@ -222,6 +222,34 @@ Indicates which values should be used to flag rows for inclusion eDish and mDish
 
 **default:** none
 
+## settings.calculate_palt
+`object`
+
+Indicates whether P<sub>ALT</sub> should be calculated for participants flagged using `settings.paltFlag`.
+
+**default:** none
+
+## settings.paltFlag
+`object`
+
+Flags records for use in the P<sub>ALT</sub> calculations. Only used if `settings.calculate_palt` is `true`. 
+
+**default:** none
+
+### settings.paltFlag.value_col
+`string`
+
+Indicates which column should be used to flag rows for P<sub>ALT</sub> analysis.
+
+**default:** none
+
+### settings.paltFlag.values
+`array` or `string`
+
+Indicates which values should be used to flag rows for for P<sub>ALT</sub> analysis.
+
+**default:** none
+
 ## settings.measure_values
 `object`
 
